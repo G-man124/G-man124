@@ -7,15 +7,16 @@ Welcome to my GitHub profile! I love building things for the web and writing scr
 ---
 
 ### 🛠️ Languages & Tools
-**Web Development:**
-HTML
-CSS
-JavaScript
+**Web Development:**\
+![HTML5](https://img.shields.io/badge/HTML5-orange)
+![CSS3](https://img.shields.io/badge/CSS3-blue)
+![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
 
-**Programming:**
-Python
+**Programming:**\
+![Python](https://img.shields.io/badge/Python-blue)
+![C++](https://img.shields.io/badge/C++-blue)
 
-**Shells & Scripting:**
-Bash
-Zsh
+**Shells & Scripting:**\
+![Bash](https://img.shields.io/badge/Bash-black)
+![Zsh](https://img.shields.io/badge/Zsh-orange)
 </div>
