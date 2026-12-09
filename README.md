@@ -1,5 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=F75C7E&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Grayson;Web+Developer+%7C+Automation+Enthusiast;Always+Learning+%26+Building" />
+<img 
+  src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=4000&pause=1000&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Grayson;I+Love+Coding;Always+Learning+%26+Building" 
+  alt="Typing SVG Animation" 
+  style="display: block; margin: auto;" 
+/>
 </div>
 
 ---
