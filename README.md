@@ -1,22 +1,30 @@
 <div align="center">
-  <h1>Hi, I'm Grayson</h1>
-
-### 👨‍💻 About Me
-Welcome to my GitHub profile! I love building things for the web and writing scripts to automate everyday tasks. Most of my time is spent working with **HTML, CSS, and JavaScript**, alongside **Python** and shell scripting.
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=32&duration=4000&pause=1000&color=F75C7E&center=true&vCenter=true&width=800&lines=Hi%2C+I'm+Grayson;Web+Developer+%7C+Automation+Enthusiast;Always+Learning+%26+Building" />
+</div>
 
 ---
 
-### 🛠️ Languages & Tools
-**Web Development:**\
-![HTML5](https://img.shields.io/badge/HTML5-orange)
-![CSS3](https://img.shields.io/badge/CSS3-blue)
-![JavaScript](https://img.shields.io/badge/JavaScript-yellow)
+## About Me
 
-**Programming:**\
-![Python](https://img.shields.io/badge/Python-blue)
-![C++](https://img.shields.io/badge/C++-blue)
+- 🌐 I build for the web with **HTML, CSS, and JavaScript**.
+- 🐍 I use **Python** for scripting and automation.
+- 🖥️ I’m exploring **C++** and shell scripting.
+- 🚀 I enjoy learning new technologies and building useful projects.
 
-**Shells & Scripting:**\
-![Bash](https://img.shields.io/badge/Bash-black)
-![Zsh](https://img.shields.io/badge/Zsh-orange)
+## Languages & Tools
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+<img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+<img src="https://img.shields.io/badge/Zsh-89E051?style=for-the-badge&logo=zsh&logoColor=black" alt="Zsh" />
+
 </div>
+
+## Support
+
+If you find one of my projects useful or interesting, consider giving it a ⭐. It helps others discover the project and encourages me to keep building.
